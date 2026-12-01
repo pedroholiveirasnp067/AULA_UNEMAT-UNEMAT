@@ -28,6 +28,7 @@ minecraft-guia/
 - Pedro Henrique de Oliveira
 - Pedro Daniel Coutinho
 - Lucas Reuel
+- Manuela Wentz
 
 ## Como visualizar
 
